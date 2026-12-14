@@ -3,7 +3,7 @@
 
 package:
   name: r-mixopt
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d6f8fcbc19bbaa95e5e332c1efbce49269c02b0acc2a4c66b13857a7bf9aed7d
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
